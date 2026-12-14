@@ -1,0 +1,21 @@
+/* AT Captcha Guard – settings page */
+.atcaptcha-admin .atcaptcha-byline{margin:4px 0 0;color:#50575e}
+.atcaptcha-admin .atcaptcha-card{background:#fff;border:1px solid #c3c4c7;padding:4px 20px 16px;margin:16px 0;max-width:960px}
+.atcaptcha-admin .atcaptcha-card h2{margin-top:16px}
+.atcaptcha-admin code{font-size:12px}
+.atcaptcha-admin .atcaptcha-locs label{display:block;margin:0 0 8px}
+.atcaptcha-admin .atcaptcha-muted{color:#996800}
+.atcaptcha-admin #atcaptcha-test-result{margin-top:12px;padding:10px 12px;border-left:4px solid #c3c4c7;background:#f6f7f7;display:none}
+.atcaptcha-admin #atcaptcha-test-result.ok{border-color:#00a32a}
+.atcaptcha-admin #atcaptcha-test-result.err{border-color:#d63638}
+.atcaptcha-admin pre{background:#f6f7f7;padding:10px;overflow:auto}
+.atcaptcha-admin .atcaptcha-donate{border-left:4px solid #d63638;padding-left:17px}
+.atcaptcha-admin .atcaptcha-donate-grid{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}
+.atcaptcha-admin .atcaptcha-donate-links{flex:1 1 260px}
+.atcaptcha-admin .atcaptcha-donate .button{display:inline-flex;align-items:center;gap:6px;min-width:220px;justify-content:center;font-size:14px;min-height:40px}
+.atcaptcha-admin .atcaptcha-donate .button .dashicons{line-height:1}
+.atcaptcha-admin .atcaptcha-btn-bmc{background:#ffdd00;border-color:#e6c700;color:#1d2327}
+.atcaptcha-admin .atcaptcha-btn-bmc:hover,.atcaptcha-admin .atcaptcha-btn-bmc:focus{background:#ffe433;border-color:#d4b800;color:#000}
+.atcaptcha-admin .atcaptcha-momo{margin:0;text-align:center;max-width:240px}
+.atcaptcha-admin .atcaptcha-momo img{display:block;width:220px;height:auto;border:1px solid #dcdcde;border-radius:6px;background:#fff}
+.atcaptcha-admin .atcaptcha-momo figcaption{margin-top:6px;font-size:12px;color:#50575e}

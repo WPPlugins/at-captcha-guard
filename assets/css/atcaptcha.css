@@ -1,0 +1,14 @@
+/* AT Captcha Guard – frontend */
+.atcaptcha-wrap{display:block;margin:0 0 1em;clear:both}
+.atcaptcha-wrap.atcaptcha-v3{margin:0}
+.atcaptcha-v2{display:inline-block;max-width:100%}
+.atcaptcha-badge-note{display:block;margin:0 0 1em;font-size:12px;line-height:1.5;opacity:.8}
+.wpcf7-form-control-wrap.atcaptcha-cf7{display:block}
+.atcaptcha-noscript{display:block;color:#d63638}
+.atcaptcha-error{display:block;margin:0 0 10px;padding:8px 12px;border-left:4px solid #d63638;background:#fcf0f1;color:#b32d2e;font-size:14px;line-height:1.5}
+.atcaptcha-error[hidden]{display:none}
+.atcaptcha-has-error .atcaptcha-v2 iframe{box-shadow:0 0 0 2px #d63638;border-radius:3px}
+@media (max-width:360px){
+	.atcaptcha-v2-wrap .atcaptcha-v2{height:68px}
+	.atcaptcha-v2{transform:scale(.85);transform-origin:0 0}
+}
